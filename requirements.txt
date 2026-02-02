@@ -1,0 +1,11 @@
+# MTK Camera Pipeline Simulator Dependencies
+# Python 3.8+
+
+# GUI
+tkinter  # Built-in, no need to install
+
+# Optional: For better visualization
+Pillow>=9.0.0
+
+# Optional: For export functionality  
+reportlab>=4.0.0
